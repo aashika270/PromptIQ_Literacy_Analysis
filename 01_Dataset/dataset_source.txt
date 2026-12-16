@@ -1,0 +1,21 @@
+DATASET SOURCE DETAILS
+======================
+Dataset name : PELS - Prompt Engineering Literacy Scale: Dataset for Prompt Quality Assessment (v1)
+File supplied: pels_prompt_engineering_literacy_scale_dataset_for_prompt_quality_assessment_v1.zip
+               -> contains PELS_Final_Justification.xlsx  (stored here as PELS_original.xlsx)
+Original source link : [PASTE THE ORIGINAL DATASET PAGE LINK HERE - AIKosh / Tathyakosh / other]
+Platform / publisher : [fill in]
+Date downloaded      : [fill in]
+Licence              : [fill in]
+
+Contents of the workbook
+  Sheet 1  PELS_Dataset  : 1,674 prompts x 10 columns
+                           (Prompt Text, Domain, C1-C6 scores, Final Score, Justification)
+  Sheet 2  Score Legend  : definition of Low (1-3), Mid (4-7), High (8-10) bands
+
+Files in this folder
+  PELS_original.xlsx     original workbook, never edited
+  raw_dataset.csv        unmodified CSV export of sheet 1 (created in Notebook 01)
+  cleaned_dataset.csv    cleaned data, 1,665 rows (created in Notebook 02)
+  features_dataset.csv   engineered features + train/test split flag (Notebook 05)
+  selected_features.json the 20 features used by the model (Notebook 05)

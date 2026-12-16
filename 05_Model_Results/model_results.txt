@@ -1,0 +1,36 @@
+PELS PROMPT-QUALITY CLASSIFIER - MODEL RESULTS
+================================================
+Final model      : Random Forest
+Parameters       : {'bootstrap': True, 'ccp_alpha': 0.0, 'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': None, 'max_features': 'sqrt', 'max_leaf_nodes': None, 'max_samples': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 1, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'monotonic_cst': None, 'n_estimators': 200, 'n_jobs': -1, 'oob_score': False, 'random_state': 42, 'verbose': 0, 'warm_start': False}
+Features used    : 20
+Train / test size: 1332 / 333
+
+TEST-SET PERFORMANCE
+Accuracy              : 0.8889
+Macro precision       : 0.8822
+Macro recall          : 0.8998
+Macro F1              : 0.8895
+Weighted F1           : 0.8881
+Macro ROC-AUC (OvR)   : 0.9682
+Baseline accuracy     : 0.5646
+
+ROBUSTNESS
+5-fold CV accuracy    : 0.9159 +/- 0.0123
+5-fold CV macro-F1    : 0.9141 +/- 0.0129
+10 random splits acc. : 0.9222 +/- 0.0159
+
+PER-CLASS (test)
+              precision    recall  f1-score   support
+
+         Low      0.879     0.816     0.847        98
+         Mid      0.899     0.904     0.902       188
+        High      0.868     0.979     0.920        47
+
+    accuracy                          0.889       333
+   macro avg      0.882     0.900     0.889       333
+weighted avg      0.889     0.889     0.888       333
+
+CONFUSION MATRIX (rows=actual, cols=predicted; order Low, Mid, High)
+[[ 80  18   0]
+ [ 11 170   7]
+ [  0   1  46]]

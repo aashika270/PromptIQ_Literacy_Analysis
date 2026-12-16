@@ -1,0 +1,22 @@
+[
+  "word_count",
+  "log_word_count",
+  "sentence_count",
+  "digit_count",
+  "cue_total",
+  "avg_sentence_len",
+  "lexical_diversity",
+  "colon_count",
+  "upper_ratio",
+  "avg_word_len",
+  "domain_EDU",
+  "domain_GEN",
+  "comma_count",
+  "cue_verify",
+  "domain_CREATE",
+  "cue_task_verb",
+  "cue_role",
+  "cue_constraint",
+  "cue_length",
+  "cue_audience"
+]
